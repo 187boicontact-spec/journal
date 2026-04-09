@@ -1,1 +1,1 @@
-# journal
+# Specimen journal 
